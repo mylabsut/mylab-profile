@@ -1,0 +1,1455 @@
+{
+ "updated": "2026-12-18",
+ "metrics": {
+  "citations": 5046,
+  "h": 34,
+  "i10": 66,
+  "c21": 1748,
+  "h21": 23,
+  "i21": 50,
+  "updated": "2026-12-18 (Google Scholar export)"
+ },
+ "publications": [
+  {
+   "t": "Chitin research revisited",
+   "c": 623,
+   "y": 2010,
+   "a": [
+    "F Khoushab",
+    "M Yamabhai"
+   ],
+   "j": "Marine drugs 8 (7), 1988-2012"
+  },
+  {
+   "t": "Intersectin, a novel adaptor protein with two Eps15 homology and five Src homology 3 domains",
+   "c": 362,
+   "y": 1998,
+   "a": [
+    "M Yamabhai",
+    "NG Hoffman",
+    "NL Hardison",
+    "PS McPherson",
+    "L Castagnoli"
+   ],
+   "j": "Journal of Biological Chemistry 273 (47), 31401-31407"
+  },
+  {
+   "t": "Splice variants of intersectin are components of the endocytic machinery in neurons and nonneuronal cells",
+   "c": 228,
+   "y": 1999,
+   "a": [
+    "NK Hussain",
+    "M Yamabhai",
+    "AR Ramjaun",
+    "AM Guy",
+    "D Baranes",
+    "JP O'Bryan"
+   ],
+   "j": "Journal of Biological Chemistry 274 (22), 15671-15677"
+  },
+  {
+   "t": "A compact phage display human scFv library for selection of antibodies to a wide variety of antigens",
+   "c": 209,
+   "y": 2009,
+   "a": [
+    "P Pansri",
+    "N Jaruseranee",
+    "K Rangnoi",
+    "P Kristensen",
+    "M Yamabhai"
+   ],
+   "j": "BMC biotechnology 9 (1), 6"
+  },
+  {
+   "t": "Mannan biotechnology: from biofuels to health",
+   "c": 194,
+   "y": 2016,
+   "a": [
+    "M Yamabhai",
+    "S Sak-Ubol",
+    "W Srila",
+    "D Haltrich"
+   ],
+   "j": "Critical reviews in biotechnology 36 (1), 32-42"
+  },
+  {
+   "t": "Screening phage-displayed combinatorial peptide libraries",
+   "c": 178,
+   "y": 2001,
+   "a": [
+    "BK Kay",
+    "J Kasanov",
+    "M Yamabhai"
+   ],
+   "j": "Methods 24 (3), 240-246"
+  },
+  {
+   "t": "Identification of a novel domain shared by putative components of the endocytic and cytoskeletal machinery",
+   "c": 169,
+   "y": 1999,
+   "a": [
+    "BK Kay",
+    "M Yamabhai",
+    "B Wendland",
+    "SD Emr"
+   ],
+   "j": "Protein Science 8 (2), 435-438"
+  },
+  {
+   "t": "The EH network",
+   "c": 168,
+   "y": 1999,
+   "a": [
+    "E Santolini",
+    "AE Salcini",
+    "BK Kay",
+    "M Yamabhai",
+    "PP Di Fiore"
+   ],
+   "j": "Experimental cell research 253 (1), 186-209"
+  },
+  {
+   "t": "Second cysteine-rich region of epidermal growth factor receptor contains targeting information for caveolae/rafts",
+   "c": 156,
+   "y": 2002,
+   "a": [
+    "M Yamabhai",
+    "RGW Anderson"
+   ],
+   "j": "Journal of Biological Chemistry 277 (28), 24843-24846"
+  },
+  {
+   "t": "Cloning, expression in Pichia pastoris, and characterization of a thermostable GH5 mannan endo-1,4-6-mannosidase from Aspergillus niger BK01",
+   "c": 153,
+   "y": 2009,
+   "a": [
+    "D Bien-Cuong",
+    "D Thi-Thu",
+    "JG Berrin",
+    "D Haltrich",
+    "T Kim-Anh",
+    "JC Sigoillot"
+   ],
+   "j": "Microbial cell factories 8 (1), 59"
+  },
+  {
+   "t": "Molecular mechanism of NPF recognition by EH domains",
+   "c": 152,
+   "y": 2000,
+   "a": [
+    "T de Beer",
+    "AN Hoofnagle",
+    "JL Enmon",
+    "RC Bowers",
+    "M Yamabhai",
+    "BK Kay"
+   ],
+   "j": "Nature Structural Biology 7 (11), 1018-1022"
+  },
+  {
+   "t": "Expression and characterization of Bacillus licheniformis chitinase (ChiA), suitable for bioconversion of chitin waste",
+   "c": 150,
+   "y": 2010,
+   "a": [
+    "C Songsiriritthigul",
+    "S Lapboonrueng",
+    "P Pechsrichuang",
+    "P Pesatcha"
+   ],
+   "j": "Bioresource Technology 101 (11), 4096-4103"
+  },
+  {
+   "t": "Secretion of recombinant Bacillus hydrolytic enzymes using Escherichia coli expression systems",
+   "c": 140,
+   "y": 2008,
+   "a": [
+    "M Yamabhai",
+    "S Emrat",
+    "S Sukasem",
+    "P Pesatcha",
+    "N Jaruseranee"
+   ],
+   "j": "Journal of Biotechnology 133 (1), 50-57"
+  },
+  {
+   "t": "Intersectin, an adaptor protein involved in clathrin-mediated endocytosis, activates mitogenic signaling pathways",
+   "c": 134,
+   "y": 2000,
+   "a": [
+    "A Adams",
+    "JM Thorn",
+    "M Yamabhai",
+    "BK Kay",
+    "JP O'Bryan"
+   ],
+   "j": "Journal of Biological Chemistry 275 (35), 27414-27420"
+  },
+  {
+   "t": "Efficient recombinant expression and secretion of a thermostable GH26 mannan endo-1,4-β-mannosidase from Bacillus licheniformis in Escherichia coli",
+   "c": 122,
+   "y": 2010,
+   "a": [
+    "C Songsiriritthigul",
+    "B Buranabanyat",
+    "D Haltrich",
+    "M Yamabhai"
+   ],
+   "j": "Microbial Cell Factories 9 (1), 20"
+  },
+  {
+   "t": "Cloning, purification, and characterization of β-galactosidase from Bacillus licheniformis DSM 13",
+   "c": 110,
+   "y": 2011,
+   "a": [
+    "O Juajun",
+    "TH Nguyen",
+    "T Maischberger",
+    "S Iqbal",
+    "D Haltrich",
+    "M Yamabhai"
+   ],
+   "j": "Applied microbiology and biotechnology 89 (3), 645-654"
+  },
+  {
+   "t": "CD4+ T cells promote humoral immunity and viral control during Zika virus infection",
+   "c": 105,
+   "y": 2019,
+   "a": [
+    "A Elong Ngono",
+    "MP Young",
+    "M Bunz",
+    "Z Xu",
+    "S Hattakam",
+    "E Vizcarra",
+    "M Yamabhai"
+   ],
+   "j": "PLoS Pathogens 15 (1), e1007474"
+  },
+  {
+   "t": "Production of recombinant Bacillus subtilis chitosanase, suitable for biosynthesis of chitosan-oligosaccharides",
+   "c": 103,
+   "y": 2013,
+   "a": [
+    "P Pechsrichuang",
+    "K Yoohat",
+    "M Yamabhai"
+   ],
+   "j": "Bioresource technology 127, 407-414"
+  },
+  {
+   "t": "β-Galactosidase from Lactobacillus pentosus: Purification, characterization and formation of galacto-oligosaccharides",
+   "c": 85,
+   "y": 2010,
+   "a": [
+    "T Maischberger",
+    "E Leitner",
+    "S Nitisinprasert",
+    "O Juajun",
+    "M Yamabhai"
+   ],
+   "j": "Biotechnology journal 5 (8), 838-847"
+  },
+  {
+   "t": "Cloning and expression of the β-galactosidase genes from Lactobacillus reuteri in Escherichia coli",
+   "c": 83,
+   "y": 2007,
+   "a": [
+    "TH Nguyen",
+    "B Splechtna",
+    "M Yamabhai",
+    "D Haltrich",
+    "C Peterbauer"
+   ],
+   "j": "Journal of biotechnology 129 (4), 581-591"
+  },
+  {
+   "t": "Generation of human and rabbit recombinant antibodies for the detection of Zearalenone by phage display antibody technology",
+   "c": 75,
+   "y": 2019,
+   "a": [
+    "P Sompunga",
+    "N Pruksametanan",
+    "K Rangnoi",
+    "K Choowongkomon"
+   ],
+   "j": "Talanta 201, 397-405"
+  },
+  {
+   "t": "OmpA signal peptide leads to heterogenous secretion of B. subtilis chitosanase enzyme from E. coli expression system",
+   "c": 63,
+   "y": 2016,
+   "a": [
+    "P Pechsrichuang",
+    "C Songsiriritthigul",
+    "D Haltrich",
+    "S Roytrakul",
+    "P Namvijtr"
+   ],
+   "j": "Springerplus 5 (1), 1200"
+  },
+  {
+   "t": "Bioconversion of chitosan into chito-oligosaccharides (CHOS) using family 46 chitosanase from Bacillus subtilis (BsSCsn46A)",
+   "c": 57,
+   "y": 2018,
+   "a": [
+    "P Pechsrichuang",
+    "SB Lorentzen",
+    "BB Aam",
+    "TR Tuveng",
+    "AG Hanrre"
+   ],
+   "j": "Carbohydrate polymers 186, 420-428"
+  },
+  {
+   "t": "One-Step Detection of Aflatoxin-B, Using scFv-Alkaline Phosphatase-Fusion Selected from Human Phage Display Antibody Library",
+   "c": 51,
+   "y": 2011,
+   "a": [
+    "K Rangnoi",
+    "N Jaruseranee",
+    "R O’Kennedy",
+    "P Pansri",
+    "M Yamabhai"
+   ],
+   "j": "Molecular biotechnology 49 (3), 240-249"
+  },
+  {
+   "t": "Display of a β-mannanase and a chitosanase on the cell surface of Lactobacillus plantarum towards the development of whole- cell biocatalysts",
+   "c": 47,
+   "y": 2016,
+   "a": [
+    "HM Nguyen",
+    "G Mathiesen",
+    "EM Stelzer",
+    "ML Pham",
+    "K Kuczkowska"
+   ],
+   "j": "Microbial Cell Factories 15 (1), 169"
+  },
+  {
+   "t": "Arole for epsin N-terminal homology/AP180 N-terminal homology (ENTH/ANTH) domains in tubulin binding",
+   "c": 46,
+   "y": 2003,
+   "a": [
+    "NK Hussain",
+    "M Yamabhai",
+    "AL Bhakar",
+    "M Metzler",
+    "SSG Ferguson"
+   ],
+   "j": "Journal of Biological Chemistry 278 (31), 28823-28830"
+  },
+  {
+   "t": "Examining the specificity of Src homology 3 domain-ligand interactions with alkaline phosphatase fusion proteins",
+   "c": 46,
+   "y": 1997,
+   "a": [
+    "M Yamabhai",
+    "BK Kay"
+   ],
+   "j": "Analytical biochemistry 247 (1), 143-151"
+  },
+  {
+   "t": "Anti-inflammatory activity of soluble chito-oligosaccharides (CHOS) on VitD3-induced human THP-1 monocytes",
+   "c": 44,
+   "y": 2021,
+   "a": [
+    "P Jitprasertwong",
+    "M Khamphio",
+    "P Petsrichuang",
+    "VGH Eijsink",
+    "W Poolsri"
+   ],
+   "j": "PLoS One 16 (2), e0246381"
+  },
+  {
+   "t": "Efficient expression and purification of recombinant glutaminase from Bacillus licheniformis (GIsA) in Escherichia coli",
+   "c": 44,
+   "y": 2012,
+   "a": [
+    "S Sinsuwan",
+    "J Yongsawatdigul",
+    "S Chumseng",
+    "M Yamabhai"
+   ],
+   "j": "Protein expression and purification 83 (1), 52-58"
+  },
+  {
+   "t": "Inhibition of WNT signaling reduces differentiation and induces sensitivity to doxorubicin in human malignant neuroblastoma SH-SY5Y cells",
+   "c": 41,
+   "y": 2017,
+   "a": [
+    "J Suebsoonthron",
+    "T Jaroonwitchawan",
+    "M Yamabhai",
+    "P Noisa"
+   ],
+   "j": "Anti-cancer drugs 28 (5), 469-479"
+  },
+  {
+   "t": "Secretory production of a beta-mannanase and a chitosanase using a Lactobacillus plantarum expression system",
+   "c": 40,
+   "y": 2016,
+   "a": [
+    "S Sak-Ubol",
+    "P Namvijitr",
+    "P Pechsrichuang",
+    "D Haltrich",
+    "TH Nguyen"
+   ],
+   "j": "Microbial Cell Factories 15 (1), 81"
+  },
+  {
+   "t": "Immobilization of β-galactosidases from Lactobacillus on chitin using a chitin-binding domain",
+   "c": 39,
+   "y": 2017,
+   "a": [
+    "ML Pham",
+    "T Leister",
+    "HA Nguyen",
+    "BC Do",
+    "AT Pham",
+    "D Haltrich"
+   ],
+   "j": "Journal of agricultural and food chemistry 65 (14), 2965"
+  },
+  {
+   "t": "Directed evolution of a Bacillus chitinase",
+   "c": 35,
+   "y": 2009,
+   "a": [
+    "C Songsiriritthigul",
+    "P Pesatcha",
+    "VGH Eijsink",
+    "M Yamabhai"
+   ],
+   "j": "Biotechnology Journal: Healthcare Nutrition Technology 4 (4), 501-509"
+  },
+  {
+   "t": "Development of a novel anti-CD19 CAR containing a fully human scFv and three costimulatory domains",
+   "c": 34,
+   "y": 2022,
+   "a": [
+    "Y Wuitti-In",
+    "J Sujjitioon",
+    "N Sawasdee",
+    "A Panya",
+    "K Kongkla",
+    "P Yuti"
+   ],
+   "j": "Frontiers in Oncology 11, 802876"
+  },
+  {
+   "t": "Enhancement and analysis of human antiaflatoxin b1 (AFB1) scFv antibody—ligand interaction using chain shuffling",
+   "c": 34,
+   "y": 2018,
+   "a": [
+    "K Rangnoi",
+    "K Choowongkomon",
+    "R O’Kennedy",
+    "F Riker",
+    "M Yamabhai"
+   ],
+   "j": "Journal of agricultural and food chemistry 66 (22), 5713-5722"
+  },
+  {
+   "t": "Deciphering contaminants and toxins in fermented food for enhanced human health safeguarding",
+   "c": 33,
+   "y": 2024,
+   "a": [
+    "OL Pop",
+    "C Ciont",
+    "R Gabbianelli",
+    "TE Coldea",
+    "CR Pop",
+    "E Mudura",
+    "T Min"
+   ],
+   "j": "Comprehensive Reviews in Food Science and Food Safety 23 (5), e13428"
+  },
+  {
+   "t": "Identification of amino acid residues responsible for the binding to anti-FLAG™ M2 antibody using a phage display combinatorial peptide library",
+   "c": 29,
+   "y": 2013,
+   "a": [
+    "W Srila",
+    "M Yamabhai"
+   ],
+   "j": "Applied biochemistry and biotechnology 171 (3), 583-589"
+  },
+  {
+   "t": "Formation of galacto-oligosaccharides during lactose hydrolysis by a novel β-galactosidase from the moderately thermophilic fungus Talaromyces thermophilus",
+   "c": 29,
+   "y": 2006,
+   "a": [
+    "P Nakkharat",
+    "KD Kulbe",
+    "M Yamabhai",
+    "D Haltrich"
+   ],
+   "j": "Biotechnology Journal: Healthcare Nutrition Technology 1 (6), 633-638"
+  },
+  {
+   "t": "Glutamine synthetase (GS) knockout (KO) using CRISPR/Cpf1 diversely enhances selection efficiency of CHO cells expressing therapeutic antibodies",
+   "c": 28,
+   "y": 2023,
+   "a": [
+    "W Srila",
+    "M Baumann",
+    "M Riedl",
+    "K Rangnoi",
+    "N Borth",
+    "M Yamabhai"
+   ],
+   "j": "Scientific Reports 13 (1), 10473"
+  },
+  {
+   "t": "A novel subtilase with NaCl-activated and oxidant-stable activity from Virgibacillussp. SK37",
+   "c": 28,
+   "y": 2011,
+   "a": [
+    "E Phrommao",
+    "J Yongsawatdigul",
+    "S Rodtong",
+    "M Yamabhai"
+   ],
+   "j": "BMC biotechnology 11 (1), 65"
+  },
+  {
+   "t": "Efficient E. coli expression systems for the production of recombinant β-mannanases and other bacterial extracellular enzymes",
+   "c": 28,
+   "y": 2011,
+   "a": [
+    "M Yamabhai",
+    "B Buranabanyat",
+    "N Jaruseranee",
+    "C Songsiriritthigul"
+   ],
+   "j": "Bioengineered bugs 2 (1), 45-49"
+  },
+  {
+   "t": "Characterisation of recombinant pyranose oxidase from the cultivated mycorrhizal basidiomycete Lyophyllum shimeji (hon- shimeji)",
+   "c": 27,
+   "y": 2010,
+   "a": [
+    "C Salaheddin",
+    "Y Takakura",
+    "M Tsunashima",
+    "B Stranzinger",
+    "O Spadiut"
+   ],
+   "j": "Microbial Cell Factories 9 (1), 57"
+  },
+  {
+   "t": "Repeated exposure to dengue virus elicits robust cross neutralizing antibodies against Zika virus in residents of Northeastern Thailand",
+   "c": 25,
+   "y": 2021,
+   "a": [
+    "S Hattakam",
+    "A Elong Ngono",
+    "M McCauley",
+    "S Shresta",
+    "M Yamabhai"
+   ],
+   "j": "Scientific Reports 11 (1), 9634"
+  },
+  {
+   "t": "A thermostable triple mutant of pyranose 2-oxidase from Trametes multicolor with improved properties for biotechnological applications",
+   "c": 25,
+   "y": 2009,
+   "a": [
+    "O Spadiut",
+    "K Radakovits",
+    "| Pisanelli",
+    "C Salaheddin",
+    "M Yamabhai",
+    "TC Tan"
+   ],
+   "j": "Biotechnology Journal: Healthcare Nutrition Technology 4 (4), 525-534"
+  },
+  {
+   "t": "Diverse biological effects of electromagnetic-treated water",
+   "c": 24,
+   "y": 2014,
+   "a": [
+    "M Yamabhai",
+    "S Chumseng",
+    "K Yoohat",
+    "W Srila"
+   ],
+   "j": "Homeopathy 103 (03), 186-192"
+  },
+  {
+   "t": "Valorization of shrimp processing waste-derived chitosan into anti-inflammatory chitosan-oligosaccharides (CHOS)",
+   "c": 23,
+   "y": 2024,
+   "a": [
+    "M Yamabhai",
+    "M Khamphio",
+    "TT Min",
+    "CN Soem",
+    "NC Cuong",
+    "WR Aprilia"
+   ],
+   "j": "Carbohydrate Polymers 324, 121546"
+  },
+  {
+   "t": "Binding characteristic of various antibody formats against aflatoxins",
+   "c": 23,
+   "y": 2021,
+   "a": [
+    "K Rangnoi",
+    "F Riker",
+    "G Wozniak-Knopp",
+    "B Cvak",
+    "R O’Kennedy"
+   ],
+   "j": "ACS omega 6 (39), 25258-25268"
+  },
+  {
+   "t": "Development of a human scFv antibody targeting the lethal Iranian cobra (Naja oxiana) snake venom",
+   "c": 22,
+   "y": 2019,
+   "a": [
+    "F Kazemi-Lomedasht",
+    "M Yamabhai",
+    "JM Sabatier",
+    "M Behdani"
+   ],
+   "j": "Toxicon 171, 78-85"
+  },
+  {
+   "t": "Formation of chitin-based nanomaterials using a chitin-binding peptide selected by phage-display",
+   "c": 21,
+   "y": 2012,
+   "a": [
+    "F Khoushab",
+    "N Jaruseranee",
+    "W Tanthanuch",
+    "M Yamabhai"
+   ],
+   "j": "International journal of biological macromolecules 50 (5), 1267-1274"
+  },
+  {
+   "t": "Cartilage regeneration potential in early osteoarthritis of the knee: a prospective, randomized, open, and blinded endpoint study comparing adipose-derived mesenchymal stem ...",
+   "c": 18,
+   "y": 2025,
+   "a": [
+    "P Tangkanjanavelukul",
+    "S Khuangsirikul",
+    "D Heebthamai",
+    "M Yamabhai"
+   ],
+   "j": "International Journal of Molecular Sciences 26 (17), 8476"
+  },
+  {
+   "t": "Codon and signal peptide optimization for therapeutic antibody production from Chinese hamster ovary (CHO) cell",
+   "c": 18,
+   "y": 2022,
+   "a": [
+    "W Srila",
+    "M Baumann",
+    "N Borth",
+    "M Yamabhai"
+   ],
+   "j": "Biochemical and Biophysical Research Communications 622, 157-162"
+  },
+  {
+   "t": "Phage display for discovery of anticancer antibodies",
+   "c": 16,
+   "y": 2024,
+   "a": [
+    "PV Istomina",
+    "AA Gorchakov",
+    "C Paoin",
+    "M Yamabhai"
+   ],
+   "j": "New Biotechnology 83, 205-218"
+  },
+  {
+   "t": "Mapping protein-protein interactions with alkaline phosphatase fusion proteins",
+   "c": 16,
+   "y": 2001,
+   "a": [
+    "M Yamabhai",
+    "BK Kay"
+   ],
+   "j": "Methods in enzymology 332, 88-102"
+  },
+  {
+   "t": "Development and characterization of human single chain antibody against Iranian Macrovipera lebetina snake venom",
+   "c": 15,
+   "y": 2021,
+   "a": [
+    "AH Eskafi",
+    "KP Bagheri",
+    "M Behdani",
+    "M Yamabhai",
+    "D Shahbazzadeh"
+   ],
+   "j": "Toxicon 197, 106-113"
+  },
+  {
+   "t": "Generation of a rabbit single-chain fragment variable (scFv) antibody for specific detection of Bradyrhizobium sp. DOAQ in both free-living and bacteroid forms",
+   "c": 15,
+   "y": 2017,
+   "a": [
+    "NX Vu",
+    "N Pruksametanan",
+    "W Srila",
+    "W Yuttavanichakul",
+    "K Teamtisong"
+   ],
+   "j": "PLoS One 12 (6), e0179983"
+  },
+  {
+   "t": "Value creation of copra meal mannan into functional manno-oligosaccharides (β-MOS) using the mannanase Bacillus man B (BiIMan26B)",
+   "c": 13,
+   "y": 2024,
+   "a": [
+    "NC Cuong",
+    "D Haltrich",
+    "TT Min",
+    "TH Nguyen",
+    "M Yamabhai"
+   ],
+   "j": "Scientific Reports 14 (1), 22363"
+  },
+  {
+   "t": "Determination of a distinguished interferon gamma epitope recognized by monoclonal antibody relating to autoantibody associated immunodeficiency",
+   "c": 13,
+   "y": 2022,
+   "a": [
+    "U Yasamut",
+    "T Wisitponchai",
+    "VS Lee",
+    "M Yamabhai",
+    "K Rangnoi"
+   ],
+   "j": "Scientific reports 12 (1), 7608"
+  },
+  {
+   "t": "Effect of morpholine and charge distribution of cyanine dyes on cell internalization and cytotoxicity",
+   "c": 13,
+   "y": 2022,
+   "a": [
+    "S Wangngae",
+    "K Chansaenpak",
+    "O Weeranantanapan",
+    "P Piyanuch"
+   ],
+   "j": "Scientific Reports 12 (1), 4173"
+  },
+  {
+   "t": "Precision immunotherapy for cholangiocarcinoma: Pioneering the use of human-derived anti-cMET single chain variable fragment in anti-cMET chimeric antigen receptor (CAR) NK cells",
+   "c": 12,
+   "y": 2024,
+   "a": [
+    "C Chiawpanit",
+    "M Wathikthinnakorn",
+    "N Sawasdee",
+    "N Phanthaphol"
+   ],
+   "j": "International Immunopharmacology 136, 112273"
+  },
+  {
+   "t": "Crystallization and preliminary crystallographic analysis of β-mannanase from Bacillus licheniformis",
+   "c": 12,
+   "y": 2011,
+   "a": [
+    "C Songsiriritthigul",
+    "S Lapboonrueng",
+    "S Roytrakul",
+    "D Haltrich",
+    "M Yamabhai"
+   ],
+   "j": "Structural Biology and Crystallization Communications 67 (2), 217-220"
+  },
+  {
+   "t": "Immunoreactivity of humanized single-chain variable fragment against its functional epitope on domain 1 of CD147",
+   "c": 11,
+   "y": 2022,
+   "a": [
+    "N Intasai",
+    "K Rangnoi",
+    "M Yamabhai",
+    "T Pamonsupornwichit",
+    "W Thongkum"
+   ],
+   "j": "Scientific Reports 12 (1), 6719"
+  },
+  {
+   "t": "Determination of Chinese hamster ovary (CHO) cell densities and antibody titers from small volumes of cell culture supernatants using multivariate analysis and partial least ...",
+   "c": 11,
+   "y": 2021,
+   "a": [
+    "S Jarusintanakorn",
+    "C Phechkrajang",
+    "P Knongkaew",
+    "E Mastrobattista"
+   ],
+   "j": "Analytical and bioanalytical chemistry 413 (23), 5743-5753"
+  },
+  {
+   "t": "Human hexa-histidine-tagged single-chain variable fragments for bioimaging of bacterial infections",
+   "c": 11,
+   "y": 2021,
+   "a": [
+    "TT Min",
+    "M Yamabhai"
+   ],
+   "j": "ACS omega 6 (1), 762-774"
+  },
+  {
+   "t": "Sticky PCR: A PCR-based protocol for targeted protein engineering",
+   "c": 11,
+   "y": 2009,
+   "a": [
+    "M Yamabhai"
+   ],
+   "j": "Biotechnology Journal: Healthcare Nutrition Technology 4 (4), 544-553"
+  },
+  {
+   "t": "Application of recombinant human scFv antibody as a powerful tool to monitor nitrogen fixing biofertilizer in rice and legume",
+   "c": 10,
+   "y": 2021,
+   "a": [
+    "KK Khaing",
+    "K Rangnoi",
+    "H Michlits",
+    "N Boonkerd",
+    "N Teaumroong"
+   ],
+   "j": "Microbiology Spectrum 9 (3), e€02094-21"
+  },
+  {
+   "t": "Characterization of recombinant malarial RecQ DNA helicase",
+   "c": 10,
+   "y": 2014,
+   "a": [
+    "P Suntornthiticharoen",
+    "W Srila",
+    "P Chavalitshewinkoon-Petmitr"
+   ],
+   "j": "Molecular and biochemical parasitology 196 (1), 41-44"
+  },
+  {
+   "t": "Ectoine enhances recombinant antibody production in Chinese hamster ovary cells by promoting cell cycle arrest",
+   "c": 9,
+   "y": 2024,
+   "a": [
+    "S Jarusintanakorn",
+    "E Mastrobattista",
+    "M Yamabhai"
+   ],
+   "j": "New Biotechnology 83, 56-65"
+  },
+  {
+   "t": "Recent studies and industrial applications of bacterial nanocellulose in the food industry",
+   "c": 8,
+   "y": 2025,
+   "a": [
+    "W Agustina",
+    "A Boontawan",
+    "C Gamonpilas",
+    "P Sukyai",
+    "M Yamabhai"
+   ],
+   "j": "Cellulose 32 (15), 8729-8756"
+  },
+  {
+   "t": "Mimotope identification from monoclonal antibodies of Burkholderia pseudomallei using random peptide phage libraries",
+   "c": 8,
+   "y": 2008,
+   "a": [
+    "N Na-Ngam",
+    "T Kalambaheti",
+    "P Ekpo",
+    "P Pitaksajjakul",
+    "N Jamornthanyawat"
+   ],
+   "j": "Transactions of the Royal Society of Tropical Medicine and Hygiene 102 ..."
+  },
+  {
+   "t": "Effects of collagen, chitosan and mixture on fibroblast responses and angiogenic activities in 2D and 3D in vitro models",
+   "c": 7,
+   "y": 2023,
+   "a": [
+    "T Binlateh",
+    "P Hutamekalin",
+    "J Yongsawatdigul",
+    "M Yamabhai"
+   ],
+   "j": "Journal of Biomedical Materials Research Part A 111 (10), 1642-1655"
+  },
+  {
+   "t": "Generation of a single-chain variable fragment antibody against feline immunoglobulin G for biosensor applications",
+   "c": 7,
+   "y": 2023,
+   "a": [
+    "N Rasri",
+    "L Tabtimmai",
+    "C Kraiya",
+    "M Yamabhai",
+    "C Sinthuvanich"
+   ],
+   "j": "ACS omega 8 (30), 27688"
+  },
+  {
+   "t": "Targeting acute myeloid cell surface using a recombinant antibody isolated from whole-cell biopanning of a phage display human scFv antibody library",
+   "c": 7,
+   "y": 2022,
+   "a": [
+    "T Sumphanapai",
+    "K Chester",
+    "S Sawatnatee",
+    "J Yeung",
+    "M Yamabhai"
+   ],
+   "j": "Medical Oncology 39 (12), 205"
+  },
+  {
+   "t": "Combined milk gel generated with a novel coagulating enzyme by Virgibacillus sp. SK37, a moderately halophilic bacterium",
+   "c": 7,
+   "y": 2014,
+   "a": [
+    "K Rangnoi",
+    "E Phrommao",
+    "M Yamabhai",
+    "J Yongsawatdigul"
+   ],
+   "j": "International Journal of Dairy Technology 67 (4), 547-553"
+  },
+  {
+   "t": "BAP-fusion: A versatile molecular probe for biotechnology research",
+   "c": 7,
+   "y": 2008,
+   "a": [
+    "M Yamabhai"
+   ],
+   "j": "Biotechnology: Research, technology and applications, 327-345"
+  },
+  {
+   "t": "Anti-CAMP1 IgG promotes macrophage phagocytosis of Cutibacterium acnes type Il",
+   "c": 6,
+   "y": 2024,
+   "a": [
+    "TT Min",
+    "K Choowongkomon",
+    "HH Htoo",
+    "P Nonejuie",
+    "D Haltrich"
+   ],
+   "j": "Microbiological Research 285, 127749"
+  },
+  {
+   "t": "Generation of recombinant scFv antibody against Ochratoxin A (OTA)",
+   "c": 6,
+   "y": 2018,
+   "a": [
+    "R Pranomphon",
+    "W Srila",
+    "M Yamabhai"
+   ],
+   "j": "Indones J Biotechnol 22 (2), 107-13"
+  },
+  {
+   "t": "Codon and signal peptide optimization to enhance therapeutic antibody production from CHO cells",
+   "c": 5,
+   "y": 2024,
+   "a": [
+    "W Srila",
+    "D Oli",
+    "M Yamabhai"
+   ],
+   "j": "Heterologous Protein Production in CHO Cells: Methods and Protocols, 33-48"
+  },
+  {
+   "t": "In Silico Identification of Selective KRAS G12D Inhibitor via Machine Learning-Based Molecular Docking Combined with Molecular Dynamics Simulation",
+   "c": 5,
+   "y": 2024,
+   "a": [
+    "P Nadee",
+    "N Prompat",
+    "M Yamabhai",
+    "S Sangkhathat",
+    "S Benjakul"
+   ],
+   "j": "Advanced Theory and Simulations 7 (10), 2400489"
+  },
+  {
+   "t": "Production of Recombinant β-Galactosidase in Lactobacillus plantarum, Using a pSIP-Based Food-Grade Expression System",
+   "c": 5,
+   "y": 2014,
+   "a": [
+    "N Thaiwong",
+    "S Thaiudom",
+    "D Haltrich",
+    "M Yamabhai"
+   ],
+   "j": "Advanced Materials Research 931, 1518-1523"
+  },
+  {
+   "t": "Identification of salt-tolerant Sinorhizobium sp. strain BL3 membrane proteins based on proteomics",
+   "c": 5,
+   "y": 2010,
+   "a": [
+    "W Tanthanuch",
+    "P Tittabutr",
+    "S Mohammed",
+    "R Matthiesen",
+    "M Yamabhai"
+   ],
+   "j": "Microbes and environments 25 (4), 275-280"
+  },
+  {
+   "t": "Modulation of antibody glycosylation in Chinese hamster ovary cells: experimental and computational analyses provide mechanistic insights",
+   "c": 4,
+   "y": 2025,
+   "a": [
+    "R Pranomphon",
+    "S Gialamoidou",
+    "M Yamabhai",
+    "| Jiménez del Val"
+   ],
+   "j": "Biotechnology Journal 20 (10), e70143"
+  },
+  {
+   "t": "Transcriptome analysis reveals the induction of apoptosis-related genes by a monoclonal antibody against a new epitope of CD99 on T-acute lymphoblastic leukemia",
+   "c": 4,
+   "y": 2024,
+   "a": [
+    "N Takheaw",
+    "K Kotemul",
+    "R Chaiwut",
+    "S Pata",
+    "W Laopajon",
+    "K Rangndi"
+   ],
+   "j": "Antibodies 13 (2), 42"
+  },
+  {
+   "t": "Effect of adenosine and cordycepin on recombinant antibody production yields in two different Chinease hamster ovary cell lines",
+   "c": 4,
+   "y": 2024,
+   "a": [
+    "S Jarusintanakorn",
+    "K Rangnoi",
+    "M Yamabhai",
+    "E Mastrobattista"
+   ],
+   "j": "Biotechnology Progress 40 (1), e3403"
+  },
+  {
+   "t": "Selection of single chain human monoclonal antibody (scFv) against Rabies virus by phage display technology",
+   "c": 4,
+   "y": 2012,
+   "a": [
+    "N Pruksametanan",
+    "M Yamabhai",
+    "P Khawplod"
+   ],
+   "j": "2012 IEEE 6th International Conference on Nano/Molecular Medicine and ..."
+  },
+  {
+   "t": "Identification and characterization of oncogenic KRAS G12V inhibitory peptides by phage display, molecular docking and molecular dynamic simulation",
+   "c": 3,
+   "y": 2025,
+   "a": [
+    "J Saetang",
+    "M Yamabhai",
+    "K Rangnoi",
+    "N Prompat",
+    "T Haewphet"
+   ],
+   "j": "Computers in Biology and Medicine 192, 110272"
+  },
+  {
+   "t": "Metabolic and Process Engineering to Control Glycan Structures for Biopharmaceuticals Produced in Cultured Mammalian Cells",
+   "c": 3,
+   "y": 2024,
+   "a": [
+    "R Pranomphon",
+    "V Tejwani",
+    "H Dahodwala",
+    "M Yamabhai",
+    "ST Sharfstein"
+   ],
+   "j": "Bioprocessing, Bioengineering and Process Chemistry in the Biopharmaceutical ..."
+  },
+  {
+   "t": "Genomic sequencing and neutralizing serological profiles during acute dengue infection: A 2017 cohort study in Nepal",
+   "c": 3,
+   "y": 2024,
+   "a": [
+    "S Prajapati",
+    "A Elong Ngono",
+    "M Mc Cauley",
+    "J Timis",
+    "S Shrestha",
+    "A Bastola"
+   ],
+   "j": "PLOS global public health 4 (11), e0002966"
+  },
+  {
+   "t": "Anti-inflammatory activity of well-defined chitooligosaccharides (chos) derived from enzymatic hydrolysis of chitosan",
+   "c": 3,
+   "y": 2022,
+   "a": [
+    "TT Min",
+    "M Yamabhai"
+   ],
+   "j": "Chitooligosaccharides: Prevention and Control of Diseases, 223-234"
+  },
+  {
+   "t": "Novel Recombinant Antibody and Protein-based Approaches for Analysis of Food and Food Contaminants with Particular Relevance to Asia",
+   "c": 3,
+   "y": 2019,
+   "a": [
+    "M Yamabhai",
+    "K Rangnoi",
+    "P Sompunga",
+    "R O'Kennedy"
+   ],
+   "j": ""
+  },
+  {
+   "t": "Production of Xylooligosaccharides (XOSs) with Anti-inflammatory and Prebiotic Activities Using Recombinant Endo-1, 4-β- xylanases from Bacillus subtilis",
+   "c": 2,
+   "y": 2026,
+   "a": [
+    "NC Cuong",
+    "D Haltrich",
+    "A Boontawan",
+    "M Yamabhai"
+   ],
+   "j": "Journal of Agricultural and Food Chemistry 74 (11), 9511"
+  },
+  {
+   "t": "Sensitive detection of nitrogen-fixing soil bacteria by impedimetric Immunosensing",
+   "c": 2,
+   "y": 2025,
+   "a": [
+    "NB Thanapaul",
+    "S Bista",
+    "P Tittabutr",
+    "V Blay",
+    "P Pinyou",
+    "M Yamabhai"
+   ],
+   "j": "ACS omega 10 (38), 44489-44498"
+  },
+  {
+   "t": "A bench-top approach for isolation of single antibody producing Chinese hamster ovary (CHO) cells using a microwell-based microfluidic device",
+   "c": 2,
+   "y": 2022,
+   "a": [
+    "S Fuadiyah",
+    "K Chotchindakun",
+    "R Phatthanakun",
+    "P Kuntanawat"
+   ],
+   "j": "Micromachines 13 (11), 1939"
+  },
+  {
+   "t": "Immune responses of selected phagotopes from monoclonal antibodies of Burkholderia pseudomallei",
+   "c": 2,
+   "y": 2008,
+   "a": [
+    "N Na-ngam",
+    "T Kalambaheti",
+    "P Ekpo",
+    "P Pitaksajjakul",
+    "N Jamornthanyawat"
+   ],
+   "j": "Southeast Asian journal of tropical medicine and public health 39 (3), 443"
+  },
+  {
+   "t": "A Convenient Method for the Screening of Compounds that Inhibit Specific Molecular Interactions Using the Alkaline Phosphatase Fusion System",
+   "c": 2,
+   "y": 2003,
+   "a": [
+    "M Yamabhai"
+   ],
+   "j": "II| WOCMAP Congress on Medicinal and Aromatic Plants-Volume 4: Targeted ..."
+  },
+  {
+   "t": "Recombinant Human IgG1 Enhances Complement-Mediated Bacteriolysis and Macrophage Phagocytosis of Pseudomonas aeruginosa via Targeting Cell Surface Polysaccharides",
+   "c": 1,
+   "y": 2026,
+   "a": [
+    "TT Min",
+    "A Guilbaud",
+    "F Pecorari",
+    "P Panomket",
+    "N Suttipanta",
+    "D Haltrich"
+   ],
+   "j": "ACS Infectious Diseases 12 (2), 841"
+  },
+  {
+   "t": "Production and applications of fluorobody from redox-engineered Escherichia coli",
+   "c": 1,
+   "y": 2023,
+   "a": [
+    "W Srila",
+    "TT Min",
+    "T Sumphanapai",
+    "K Rangnoi",
+    "M Berkmen",
+    "M Yamabhai"
+   ],
+   "j": "Applied microbiology and biotechnology 107 (5), 1959-1970"
+  },
+  {
+   "t": "Mapping protein-protein interactions with phage-displayed combinatorial peptide libraries",
+   "c": 1,
+   "y": 1998,
+   "a": [
+    "BK Kay",
+    "M Yamabhai",
+    "J Kasanov",
+    "A Kourakine"
+   ],
+   "j": "FASEB JOURNAL 12 (8), A1320-A1320"
+  },
+  {
+   "t": "Pro-algesic fibroblast phenotypic switching: a novel mechanism of idiopathic orofacial pain",
+   "c": 0,
+   "y": 2026,
+   "a": [
+    "BB Thapa",
+    "W Tiskratok",
+    "P Jitprasertwong",
+    "M Yamabhai",
+    "N Chuinsiri"
+   ],
+   "j": "Medical Hypotheses, 112245"
+  },
+  {
+   "t": "Heterogeneous co-circulation of multiple DENV-1 and DENV-2 genotypes in Vung Tau during the 2023 dengue outbreak in Vietnam",
+   "c": 0,
+   "y": 2026,
+   "a": [
+    "MA Da Costa",
+    "HTB Vu",
+    "ASL Yeo",
+    "J Manalaysay",
+    "B Ay",
+    "K Haga",
+    "H Horio"
+   ],
+   "j": "Tropical Medicine and Health 54 (1), 221"
+  },
+  {
+   "t": "Impact of Copper and Melezitose Supplementation on Adalimumab Production and N-linked Glycosylation in Chinese Hamster Ovary Cell Culture",
+   "c": 0,
+   "y": 2026,
+   "a": [
+    "R Pranomphon",
+    "ST Sharfstein",
+    "M Yamabhai",
+    "C Griinwald-Gruber"
+   ],
+   "j": "Chiang Mai Journal of Science 53 (5), €2026080"
+  },
+  {
+   "t": "Experimental and Computational Analysis of Glycan Processing at Increased Monoclonal Antibody Productivities",
+   "c": 0,
+   "y": 2026,
+   "a": [
+    "R Pranomphon",
+    "S Gialamoidou",
+    "M Yamabhai",
+    "ST Sharfstein",
+    "lJ del Val"
+   ],
+   "j": "Metabolic Engineering Communications, e00285"
+  },
+  {
+   "t": "A Fusion of a Maltose-Binding Protein with Bacillus subtilis chitosanase (MBP-BsCsnA) is Suitable for the Conversion of Chitosan into Value-Added Chitosan-Oligosaccharides",
+   "c": 0,
+   "y": 2026,
+   "a": [
+    "WR Aprilia",
+    "K Sakunsansern",
+    "TT Min",
+    "NC Cuong",
+    "D Haltrich"
+   ],
+   "j": "Biocatalysis and Agricultural Biotechnology, 104009"
+  },
+  {
+   "t": "Applying recombinant antibodies for quality control of mixed-culture peanut bradyrhizobial inoculant",
+   "c": 0,
+   "y": 2026,
+   "a": [
+    "C Singtothong",
+    "N Pruksametanan",
+    "T Greetatorn",
+    "K Rangnoi",
+    "P Boonchuen"
+   ],
+   "j": "AMB Express 16 (1), 36"
+  },
+  {
+   "t": "Identification of internalizing ScFvs for EGFR inhibition and apoptosis induction in cholangiocarcinoma cells",
+   "c": 0,
+   "y": 2025,
+   "a": [
+    "A Sayinta",
+    "J Duangdara",
+    "T Sumphanapai",
+    "K Rangnoi",
+    "B Boonsri"
+   ],
+   "j": "Scientific Reports 15 (1), 40648"
+  },
+  {
+   "t": "Isolation and characterization of single-chain variable fragment (scFv) antibody against polymeric immunoglobulin receptor, a potential diagnostic biomarker for Opisthorchis-associated cholangiocarcinoma",
+   "c": 0,
+   "y": 2025,
+   "a": [
+    "M Pholhelm",
+    "T Thanananta",
+    "M Yamabhai",
+    "A Sayinta",
+    "N Kumsiri"
+   ],
+   "j": "ScienceAsia 51 (4)"
+  },
+  {
+   "t": "Modulation of antibody glycosylation in Chinese hamster ovary cells: An experimental and computational study",
+   "c": 0,
+   "y": 2025,
+   "a": [
+    "R Pranomphon",
+    "S Gialamoidou",
+    "M Yamabhai",
+    "IJ Val",
+    "S Sharfstein"
+   ],
+   "j": "Authorea"
+  },
+  {
+   "t": "Identification of anti-bacterial recombinant antibodies from a phage display antibody library for therapeutic and diagnostic purposes",
+   "c": 0,
+   "y": 2025,
+   "a": [
+    "M Yamabhai"
+   ],
+   "j": "New Biotechnology 85, 129"
+  },
+  {
+   "t": "Generation and selection of novel human-neutralizing single chain variable fragments against rabies virus from immunized phage display libraries",
+   "c": 0,
+   "y": 2025,
+   "a": [
+    "A Chorpunkul",
+    "K Limkittikul",
+    "W Saengseesom",
+    "W Phongphaew"
+   ],
+   "j": "Heliyon 11 (6)"
+  },
+  {
+   "t": "A modified protein of interferon gamma and its use thereof (patent)",
+   "c": 0,
+   "y": 2025,
+   "a": [
+    "C Tayapiwatana",
+    "U Yasamut",
+    "M Yamabhai",
+    "VS Lee"
+   ],
+   "j": "US Patent App. 18/249,932"
+  },
+  {
+   "t": "Modulation and control of antibody glycosylation: An experimental and computational study",
+   "c": 0,
+   "y": 2025,
+   "a": [
+    "S Sharfstein",
+    "R Pranomphon",
+    "S Gialamoidou",
+    "M Yamabhai"
+   ],
+   "j": ""
+  },
+  {
+   "t": "Biomimicking the Formation of Nacre/Shell: One Step Forward",
+   "c": 0,
+   "y": 2012,
+   "a": [
+    "F Khoushab",
+    "M Yamabhai",
+    "KJ Haller"
+   ],
+   "j": "Bio-Inspired Models of Network, Information, and Computing Systems, 56"
+  },
+  {
+   "t": "Directed Evolution of Industrial Enzyme by DNA Shuffling",
+   "c": 0,
+   "y": 2009,
+   "a": [
+    "M Yamabhai"
+   ],
+   "j": "Suranaree University of Technology"
+  },
+  {
+   "t": "Identification and characterization of intersectin: a novel component of the endocytic machinery (Ph.D. thesis)",
+   "c": 0,
+   "y": 1998,
+   "a": [
+    "M Yamabhai"
+   ],
+   "j": "The University of North Carolina at Chapel Hill"
+  },
+  {
+   "t": "Mapping protein-protein interactions with phage",
+   "c": 0,
+   "y": 1997,
+   "a": [
+    "BK Kay",
+    "N Hardison",
+    "S Sekely",
+    "M Yamabhai"
+   ],
+   "j": "FASEB Journal 11 (9), A1124"
+  },
+  {
+   "t": "Discovery of Specific Recombinant Antibody for Smart Theranostics",
+   "c": 0,
+   "y": null,
+   "a": [
+    "M Yamabhai"
+   ],
+   "j": "Opening speech, Rector of Universitas Brawijaya"
+  },
+  {
+   "t": "Development of Stable Cell Line for Producing Monoclonal Antibody using GS-Knockout CHO Cells with Glutamine Synthetase System",
+   "c": 0,
+   "y": null,
+   "a": [
+    "S Fuadiyah",
+    "W Srila",
+    "TT Min",
+    "M Yamabhai"
+   ],
+   "j": ""
+  },
+  {
+   "t": "Screening of scFv specific to expressed PD-L1 by cholangiocarcinoma KKU-213 cell line for cancer immunotherapy",
+   "c": 0,
+   "y": null,
+   "a": [
+    "M Wathikthinnakon",
+    "N Sawasdee",
+    "K Kongkla",
+    "C Chiawpanit",
+    "J Sujjitjoon"
+   ],
+   "j": ""
+  }
+ ]
+}
