@@ -1,5 +1,131 @@
 {
- "updated": null,
- "countries": [],
- "institutions": []
+ "updated": "2026-12-18",
+ "source": "Preliminary: institutions of frequent co-authors were assigned by hand from the Scholar author lists. The automatic OpenAlex update replaces this.",
+ "countries": [
+  {
+   "code": "AT",
+   "count": 23
+  },
+  {
+   "code": "US",
+   "count": 19
+  },
+  {
+   "code": "TH",
+   "count": 10
+  },
+  {
+   "code": "IE",
+   "count": 4
+  },
+  {
+   "code": "NL",
+   "count": 3
+  },
+  {
+   "code": "NO",
+   "count": 3
+  },
+  {
+   "code": "MY",
+   "count": 2
+  },
+  {
+   "code": "IR",
+   "count": 2
+  }
+ ],
+ "institutions": [
+  {
+   "name": "BOKU University, Vienna",
+   "country": "AT",
+   "lat": 48.2486,
+   "lng": 16.3358,
+   "count": 23
+  },
+  {
+   "name": "University of North Carolina at Chapel Hill",
+   "country": "US",
+   "lat": 35.9049,
+   "lng": -79.0469,
+   "count": 9
+  },
+  {
+   "name": "University at Albany, SUNY",
+   "country": "US",
+   "lat": 42.686,
+   "lng": -73.823,
+   "count": 6
+  },
+  {
+   "name": "Dublin City University",
+   "country": "IE",
+   "lat": 53.3855,
+   "lng": -6.2579,
+   "count": 4
+  },
+  {
+   "name": "Chiang Mai University",
+   "country": "TH",
+   "lat": 18.8,
+   "lng": 98.95,
+   "count": 4
+  },
+  {
+   "name": "Norwegian University of Life Sciences (NMBU), Ås",
+   "country": "NO",
+   "lat": 59.665,
+   "lng": 10.78,
+   "count": 3
+  },
+  {
+   "name": "La Jolla Institute for Immunology",
+   "country": "US",
+   "lat": 32.889,
+   "lng": -117.239,
+   "count": 3
+  },
+  {
+   "name": "Utrecht University",
+   "country": "NL",
+   "lat": 52.0907,
+   "lng": 5.1214,
+   "count": 3
+  },
+  {
+   "name": "Mahidol University (Siriraj)",
+   "country": "TH",
+   "lat": 13.759,
+   "lng": 100.485,
+   "count": 3
+  },
+  {
+   "name": "Kasetsart University",
+   "country": "TH",
+   "lat": 13.845,
+   "lng": 100.57,
+   "count": 3
+  },
+  {
+   "name": "Pasteur Institute of Iran, Tehran",
+   "country": "IR",
+   "lat": 35.7378,
+   "lng": 51.399,
+   "count": 2
+  },
+  {
+   "name": "University of Malaya",
+   "country": "MY",
+   "lat": 3.121,
+   "lng": 101.654,
+   "count": 2
+  },
+  {
+   "name": "UT Southwestern Medical Center, Dallas",
+   "country": "US",
+   "lat": 32.812,
+   "lng": -96.84,
+   "count": 1
+  }
+ ]
 }
